@@ -4,7 +4,7 @@
 A dual-layer AI-powered resume screening tool that ranks candidates against a Job Description using both custom scoring logic and Claude AI.
 
 ## Live Demo
-[Click here to open the tool](https://1sarthak9.github.io/ai-resume-screener/AI_Resume_Screener_v2.html)
+[Click here to open the tool](https://1sarthak9.github.io/ai-resume-screener/)
 
 ## How It Works
 
